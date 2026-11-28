@@ -1,0 +1,60 @@
+{
+  "chapters": [
+    {
+      "title": "The Prisoner",
+      "start": 0.0
+    },
+    {
+      "title": "The Scrapyard",
+      "start": 116.898
+    },
+    {
+      "title": "The University of Marc Rich",
+      "start": 234.438
+    },
+    {
+      "title": "The Phone Call",
+      "start": 454.686
+    },
+    {
+      "title": "Skydiver",
+      "start": 604.218
+    },
+    {
+      "title": "The Ladder",
+      "start": 740.31
+    },
+    {
+      "title": "The Essex",
+      "start": 998.214
+    },
+    {
+      "title": "The Ship",
+      "start": 1121.826
+    },
+    {
+      "title": "Abidjan",
+      "start": 1342.374
+    },
+    {
+      "title": "The Reckoning",
+      "start": 1564.962
+    },
+    {
+      "title": "The Quiet Australian",
+      "start": 1768.134
+    },
+    {
+      "title": "The Bill Arrives",
+      "start": 2004.87
+    },
+    {
+      "title": "The Ledger",
+      "start": 2171.598
+    },
+    {
+      "title": "The Man Who Never Spoke",
+      "start": 2357.97
+    }
+  ]
+}
